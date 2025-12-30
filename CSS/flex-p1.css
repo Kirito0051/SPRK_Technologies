@@ -1,0 +1,47 @@
+.container {
+    display: flex;
+    padding: 12px;
+    box-sizing: border-box;
+    border: 2px solid black;
+}
+
+.item {
+    border: 2px solid black;
+    box-sizing: border-box;
+    background-color: lightblue;
+    text-align: center;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    font-size: 30px;
+}
+
+.w1 {
+    width: 33.33%;
+}
+
+.w2 {
+    width: 30%;
+}
+
+.fc2 {
+    justify-content: space-between;
+}
+
+.calc {
+    gap: calc(10% /2);
+}
+
+.ml {
+    margin-left: 5%;
+}
+
+.w4 {
+    width: calc(33.33% - (20px / 3));
+    /* have to adujust the width to take into account 30px gap
+    
+    there are 2 gaps so 40px total */
+}
+
+.fc4 {
+    gap: 20px;
+}

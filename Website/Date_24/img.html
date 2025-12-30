@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <style>
+        .img-container {
+            width: 1000px;
+            margin-left: 30px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .img-container img {
+            width: 100%;
+        }
+
+        .cover {
+            background-color: rgb(0, 0, 0, 0);
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            transition: 0.5s;
+        }
+
+        .img-container:hover .cover {
+            background-color: rgb(0, 0, 0, 0.4);
+        }
+
+        .img-container p {
+            color: white;
+            font-family: "popins", cursive;
+            text-align: justify;
+            padding: 30px;
+            font-size: 20px;
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            transform: translateY(100%);
+            transition: 0.5s;
+
+        }
+
+        .img-container:hover p {
+            transform: translateY(0);
+        }
+    </style>
+
+    <div class="img-container">
+        <img src="/Date_17/Images/pexels-kamo11235-667838.jpg" alt="">
+        <div class="cover">
+        </div>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Esse, magnam totam. Est quam perferendis optio,
+            labore doloremque odio nemo aliquam ex voluptates exercitationem distinctio nihil, eveniet vero eos corporis
+            at!
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut nesciunt ex non nihil voluptatem? Quod hic
+            magnam at? Est, debitis qui! Eos pariatur tempora soluta quam quaerat. Dolorem, tempore reprehenderit.</p>
+    </div>
+
+</body>
+
+</html>

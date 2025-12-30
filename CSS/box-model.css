@@ -1,0 +1,90 @@
+.box {
+    width: 200px;
+    height: 200px;
+    background-color: salmon;
+}
+
+/* Equal padding on all sides */
+.p1 {
+    padding: 20px;
+}
+
+/* Padding with different top/bottom and left/right */
+.p2 {
+    padding: 10px 20px;
+}
+
+/* Different padding for top, right, bottom, left */
+.p3 {
+    padding: 10px 20px 30px 40px;
+}
+
+/* Padding only on the left */
+.p4 {
+    padding-left: 50px;
+}
+
+/* You can also try:
+   padding-right, padding-bottom, padding-top
+*/
+
+.b2{
+    border: 5px solid purple;
+}
+
+.b3 {
+    border-left: 5px inset blue;
+    border-bottom: 10px dashed green;
+    border-right: 12px dotted red;
+    border-top: 8px double black;
+}
+
+.br1 {
+    border-radius: 25px;
+}
+
+.br2 {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 30px;
+    border-bottom-left-radius: 40px;
+}
+
+.br3 {
+    border-radius: 50%;
+}
+
+.rec {
+    width: 300px;
+    height: 150px;
+    background-color: lightblue;
+}
+
+.Oval {
+    width: 200px;
+    height: 100px;
+    background-color: lightcoral;
+    border-radius: 50%;
+    /* simpler way — still makes an oval */
+}
+.m1 {
+    margin: 30px;
+}
+
+/* margin: 10px 20px ...
+margin-left....
+refer to padding
+analogous remarks apply to margin */
+.container {
+    height: 400px;
+    border: 2px solid black;
+    padding: 10px;
+}
+
+.m2 {
+    /* a parent element is required */
+    margin: auto;
+    /* only horizontal centering */
+    /* width: 150px;
+    background-color: lightgreen; */
+}

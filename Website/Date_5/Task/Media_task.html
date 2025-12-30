@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        .container {
+            display: flex;
+            gap: 20px;
+            margin: 10px;
+        }
+
+        .container img {
+            width: 30%;
+            object-fit: cover;
+            border-radius: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                flex-wrap: wrap;
+            }
+
+            .container img {
+                width: calc(50% - 20px);
+            }
+        }
+
+        @media (max-width: 576px) {
+            .container img {
+                width: 100%;
+            }
+        }
+    </style>
+
+    <div class="container">
+        <img src="Img/pexels-alex-andrews-271121-2295744.jpg" alt="">
+        <img src="Img/pexels-marcus-pinho-328812-923360.jpg" alt="">
+        <img src="Img/pexels-pixabay-257532.jpg" alt="">
+    </div>
+
+</body>
+
+</html>

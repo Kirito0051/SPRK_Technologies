@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <style>
+        .slider-container {
+            display: flex;
+            width: 600%;
+            height: 500px;
+        }
+
+        .slidermain {
+            width: 400px;
+            overflow: hidden;
+        }
+
+        .slidermain sliderimage {
+            width: calc(100% / 6);
+        }
+
+        @keyframes slidermain {
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(-83.3%);
+            }
+        }
+
+        .animate {
+            animation-name: slidermain;
+            animation-duration: 7s;
+            animation-timing-function: linear;
+            animation-iteration-count: infinite;
+        }
+
+
+        .animate:hover {
+            animation-play-state: paused;
+        }
+    </style>
+
+
+    <div class="slidermain">
+        <div class="slider-container animate">
+            <img src="Food/Food_1.jpg" alt="" class="sliderimage">
+            <img src="Food/Food_1.jpg" alt="" class="sliderimage">
+            <img src="Food/Food_1.jpg" alt="" class="sliderimage">
+            <img src="Food/Food_1.jpg" alt="" class="sliderimage">
+            <img src="Food/Food_1.jpg" alt="" class="sliderimage">
+            <img src="Food/Food_1.jpg" alt="" class="sliderimage">
+        </div>
+    </div>
+</body>
+
+</html>
+</body>
+
+</html>

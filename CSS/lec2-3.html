@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=st, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<!-- css apply newer css / newer css is applied  -->
+ <!-- imporatance always comes first  -->
+
+ <!-- css ordering selector 
+  1) newer css
+  2) specification / importance 
+        browser css
+        universal css
+        tag selector
+        class selector 
+        id selector
+        inline css
+        important 
+        -->
+<body>
+
+    <style>
+        .highlight {
+            color: yellow;
+        }
+    </style>
+
+    <style>
+        h1{
+            background-color: aqua;
+            color: cyan;
+            font-family: sans-serif;
+        }
+    </style>
+    <style>
+        h1{
+            background-color: lightsalmon;
+        }
+    </style>
+
+<h1>Hello there</h1>
+<h1 class="highlight"> hello word</h1>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        .container {
+            display: flex;
+            padding: 16px;
+            gap: 16px;
+            flex-wrap: 16px;
+        }
+
+        .box {
+            /* A B C D -> have 3 gaps - each gap is 16px - so total width in gaps =
+            16 x 3 = 48px */
+            /* so the width of each div will be 48 / 4 = 12px */
+            width: calc(25% - 12px);
+            padding: 16px;
+            background-color: lightblue;
+            border-radius: 16px;
+        }
+
+        .box h1 {
+            text-align: center;
+        }
+
+        .box p {
+            margin-top: 16px;
+        }
+
+        @media(max-width: 992px) {
+            .box {
+                /* A B -> have 1 gaps - each gap is 16px - so total width in gaps =
+                16 x 1 = 16px */
+                /* so the width of each div will be 16 / 2 = 8px */
+                width: calc(50% - 8px);
+            }
+        }
+
+        @media(max-width: 600px) {
+            .box {
+                width: 100%;
+            }
+        }
+    </style>
+    <div class="container">
+        <div class="box">
+            <h1>Hi there</h1>
+            <p>lorem ipsum dolor sit amet consectetur adipisicing elit. Quas perspiciatis cum quae sint iusto
+                voluptatum dicta adipisci, expedita quisquam voluptatibus, explicabo ut totam aut molestias, natus in.
+                Voluptates, cumque minus?</p>
+        </div>
+        <div class="box">
+            <h1>Hi there</h1>
+            <p>lorem ipsum dolor sit amet consectetur adipisicing elit. Quas perspiciatis cum quae sint iusto
+                voluptatum dicta adipisci, expedita quisquam voluptatibus, explicabo ut totam aut molestias, natus in.
+                Voluptates, cumque minus?</p>
+        </div>
+        <div class="box">
+            <h1>Hi there</h1>
+            <p>lorem ipsum dolor sit amet consectetur adipisicing elit. Quas perspiciatis cum quae sint iusto
+                voluptatum dicta adipisci, expedita quisquam voluptatibus, explicabo ut totam aut molestias, natus in.
+                Voluptates, cumque minus?</p>
+        </div>
+        <div class="box">
+            <h1>Hi there</h1>
+            <p>lorem ipsum dolor sit amet consectetur adipisicing elit. Quas perspiciatis cum quae sint iusto
+                voluptatum dicta adipisci, expedita quisquam voluptatibus, explicabo ut totam aut molestias, natus in.
+                Voluptates, cumque minus?</p>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

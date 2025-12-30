@@ -1,0 +1,96 @@
+.container {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    border: 2px solid black;
+}
+
+div {
+    box-sizing: border-box;
+}
+
+.box {
+    width: 49%;
+    height: 550px;
+    border: 2px solid red;
+}
+
+h4,
+p {
+    font-family: "Birthstone", cursive;
+    font-size: 28px;
+}
+
+h1,
+p {
+    font-family: "Birthstone", cursive;
+}
+
+.big {
+    background-image: url('turtle_large.jpg');
+}
+
+.small {
+    background-image: url('turtle_small.jpg ');
+}
+
+.rx {
+    background-repeat: repeat-x;
+}
+
+.ry {
+    background-repeat: repeat-y;
+}
+
+.nr {
+    background-repeat: no-repeat;
+}
+
+.sc {
+    background-size: cover;
+}
+
+.co {
+    background-size: contain;
+}
+
+.s-100 {
+    background-size: 100% 100%;
+
+}
+
+.custom {
+    background-size: 300px 150px;
+}
+
+.t {
+    background-position: top;
+    background-repeat: no-repeat;
+}
+
+.bottom {
+    background-position: bottom;
+    background-repeat: no-repeat;
+}
+
+.l {
+    background-position: left;
+    background-repeat: no-repeat;
+}
+
+.r {
+    background-position: right;
+    background-repeat: no-repeat;
+}
+
+.center {
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.best {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}

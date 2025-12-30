@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="flex.css">
+</head>
+
+<body>
+    <!-- Flex is the modern way of arranging things on a website / layout. -->
+    <h3>Normal Div</h3>
+    <div class="container">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+
+    <h3>Flex Div</h3>
+    <ul>
+        <li>container is called flex-container</li>
+        <li>boxes are called flex children flex items</li>
+        <li>flex items by default stretch to fill the cross axis</li>
+        <li>flex items are aligned side by side by default</li>
+    </ul>
+    <div class="container flex">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+
+    <h3>Flex Direction</h3>
+    <ul>
+        <li>Decides in which direction flex items will "flow"</li>
+        <li>This direction is also called "along the axis" or just "axis"</li>
+        <li>The direction perpendicular to flex direction is called cross-axis</li>
+        <li>Default is <code>flex-direction:row;</code></li>
+    </ul>
+    <h4>Direction: row-reverse</h4>
+    <div class="container flex fd-rr">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+    <h4>Direction: column</h4>
+    <div class="container flex fd-c">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+    <h4>Direction: column reverse</h4>
+    <div class="container flex fd-cr">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+    <h3>flex wrap</h3>
+    <ul>
+        <li>
+            by default, flex items try to fit into one line. You can change that with the property
+            <code>flex-wrap</code>
+        </li>
+        <li>
+            wrap reverse works like wrap but in reverse order
+        </li>
+    </ul>
+
+    <h4>Wrap</h4>
+    <div class="container flex fw-w">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+
+
+    <h4>Wrap-reverse</h4>
+    <div class="container flex fw-wr">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+
+    <h3>justify content </h3>
+    <ul>
+        <li>
+            align text along the main axis
+        </li>
+
+    </ul>
+
+    <h4>center</h4>
+    <div class="container flex jc-c">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+    <h4>flex-end</h4>
+    <div class="container flex  jc-fe">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+    <h4>space-around </h4>
+    <div class="container flex  jc-sa">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+    <h4>space-between </h4>
+    <div class="container flex jc-sb">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+    <h4>space-evenly </h4>
+    <div class="container flex jc-se">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+
+    <h4>center (column) </h4>
+    <div class="container flex fd-c jc-c">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+    <h4>flex-end (column) </h4>
+    <div class="container flex fd-c jc-fe">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+    <h4>space-around (column)</h4>
+    <div class="container flex fd-c jc-sa">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+    <h4>space-between (column)</h4>
+    <div class="container flex fd-c jc-sb">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+    <h4>space-evenly (column)</h4>
+    <div class="container flex fd-c jc-se">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+
+    <h3>Align items</h3>
+    <ul>
+        <li>
+            align flex items along the cross axis
+        </li>
+
+    </ul>
+
+    <h4>Aligen items center </h4>
+    <div class="container flex ai-c">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+    <h4>Aligen items flex start</h4>
+    <div class="container flex ai-s ">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+    <h4>Aligen items flex end </h4>
+    <div class="container flex ai-e">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+
+    <h4>Aligen items baseline</h4>
+    <div class="container flex ai-b">
+        <div class="box">1</div>
+        <div class="box " style="font-size: 50px;">2</div>
+        <div class="box">3</div>
+        <div class="box" style="font-size: 60px;">4</div>
+        <div class="box">5</div>
+    </div>
+
+    <h3>Align content</h3>
+    <ul>
+        <li>
+            works only if there are multiple lines (flex-wrap)
+        </li>
+        <li>
+            aligns the whole lines in the flex container
+        </li>
+    </ul>
+    <h4>Aligen content center </h4>
+    <div class="container flex ac-c fw-w">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+
+    <h4>Aligen cantent flex start </h4>
+    <div class="container flex ac-s fw-w">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+
+    <h4>Aligen content flex end </h4>
+    <div class="container flex ac-e fw-w">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+
+    <h4>Aligen content space-between </h4>
+    <div class="container flex ac-sb fw-w">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+
+    <h4>Aligen content space-evenly </h4>
+    <div class="container flex ac-se fw-w">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+
+    <h1>flex item property</h1>
+
+    <h4>Flex_grow </h4>
+    <div class="container flex ai-s">
+        <div class="box">1</div>
+        <div class="box g2">2</div>
+        <div class="box">3</div>
+        <div class="box g3">4</div>
+        <div class="box">5</div>
+    </div>
+
+    <h4>Flex_shrink</h4>
+    <div class="container flex ai-s ">
+        <div class="box s2">1</div>
+        <div class="box">2</div>
+        <div class="box s3">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+
+    <h4>Align_self center</h4>
+    <div class="container flex ai-s  ">
+        <div class="box as-fe">1</div>
+        <div class="box">2</div>
+        <div class="box as-c">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+
+    <h4>Align_self end</h4>
+    <div class="container flex ai-s ">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box as-fe">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+
+    <h4>gap</h4>
+    <div class="container flex ai-s">
+        <div class="box gap1">1</div>
+        <div class="box">2</div>
+        <div class="box gap2">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+
+    <div style="height:1500px;"></div>
+
+
+</body>
+
+
+</html>

@@ -1,0 +1,142 @@
+.container {
+    height: 500px;
+    box-sizing: border-box;
+    border: 2px solid black;
+}
+
+.box {
+    width: 100px;
+    border: 2px solid black;
+    box-sizing: border-box;
+    background-color: lightblue;
+    text-align: center;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    font-size: 30px;
+}
+
+.box,
+h3,
+h4 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+p,
+li {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+
+.flex {
+    display: flex;
+}
+
+.fd-rr {
+    flex-direction: row-reverse;
+}
+
+.fd-c {
+    flex-direction: column;
+}
+
+.fd-cr {
+    flex-direction: column-reverse;
+}
+
+.fw-w {
+    flex-wrap: wrap;
+}
+
+.fw-wr {
+    flex-wrap: wrap-reverse;
+}
+
+.jc-c {
+    justify-content: center;
+}
+
+.jc-fe {
+    justify-content: flex-end;
+}
+
+.jc-sa {
+    justify-content: space-around;
+}
+
+.jc-sb {
+    justify-content: space-between;
+}
+
+.jc-se {
+    justify-content: space-evenly;
+}
+
+.ai-c {
+    align-items: center;
+}
+
+.ai-s {
+    align-items: flex-start;
+}
+
+.ai-e {
+    align-items: flex-end;
+}
+
+
+.ai-b {
+    align-items: baseline;
+}
+
+.ac-c {
+    align-content: center;
+}
+
+.ac-s {
+    align-content: start;
+}
+
+.ac-e {
+    align-content: end;
+}
+
+.ac-sb {
+    align-content: space-between;
+}
+
+.ac-se {
+    align-content: space-evenly;
+}
+
+.g2 {
+    flex-grow: 2;
+}
+
+.g3 {
+    flex-grow: 3;
+}
+
+.s2 {
+    flex-shrink: 2;
+}
+
+.s3 {
+    flex-shrink: 3;
+}
+
+.as-c {
+    align-self: center;
+}
+
+.as-fe {
+    align-self: flex-end;
+}
+
+
+.gap1 {
+    gap: 20px 10px;
+}
+
+.gap2 {
+    gap: 20px 40px;
+}

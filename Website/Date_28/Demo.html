@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <style>
+        .box {
+            width: 200px;
+            height: 200px;
+            background-color: lightblue;
+            transition: 1s linear;
+            /* duration, timing function */
+            display: flex;
+            font-size: 50px;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .ttx:hover {
+            transform: translateX(100px);
+        }
+
+        .tty:hover {
+            transform: translateY(100px);
+        }
+
+        .tt:hover {
+            transform: translate(100px, 50px);
+        }
+
+        .trx:hover {
+            transform: rotateX(180deg);
+        }
+
+        .try:hover {
+            transform: rotateY(180deg);
+        }
+
+        .trz:hover {
+            transform: rotateZ(180deg);
+        }
+
+        /*rotateZ = rotate */
+    </style>
+    <h4>TranslateX</h4>
+    <div class="box ttx"></div>
+    <h4>TranslateY</h4>
+    <div class="box tty"></div>
+    <h4>Translate</h4>
+    <div class="box tt"></div>
+    <h4>RotateX</h4>
+    <div class="box trx">Demo</div>
+    <h4>RotateY</h4>
+    <div class="box try">Demo</div>
+    <h4>RotateZ</h4>
+    <div class="box trz">Demo</div>
+
+    <style>
+        .sclx:hover {
+            transform: scaleX(1.5);
+        }
+
+        .scly:hover {
+            transform: scaleY(1.5);
+        }
+
+        .scl:hover {
+            transform: scale(1.5, 1.5);
+        }
+    </style>
+
+    <h4>ScaleX</h4>
+    <div class="box sclx">Demo</div>
+    <h4>ScaleY</h4>
+    <div class="box scly">Demo</div>
+    <h4>Scale</h4>
+    <div class="box scl">Demo</div>
+
+    <style>
+        .skwx:hover {
+            transform: skewX(30deg);
+        }
+
+        .skwy:hover {
+            transform: skewY(30deg);
+        }
+
+        .skw:hover {
+            transform: skew(30deg, 30deg);
+        }
+    </style>
+
+    <h4>SkewX</h4>
+    <div class="box skwx">Demo</div>
+    <h4>SkewY</h4>
+    <div class="box skwy">Demo</div>
+    <h4>Skew</h4>
+    <div class="box skw">Demo</div>
+
+</body>
+
+</html>

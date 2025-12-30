@@ -1,0 +1,15 @@
+h1{
+    background-color: rgb(122, 196, 219);
+}
+
+h2{
+    background-color: rgb(219, 122, 196);
+}
+
+#sample{
+    background-color: rgb(196, 219, 122);
+}
+
+.custom{
+    background-color: rgb(150, 150, 150);
+}

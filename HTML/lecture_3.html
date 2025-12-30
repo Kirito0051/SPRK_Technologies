@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- In a real website it could be something like this
+    <form method="post" action="http://www.yoursite.com/register">
+
+        required: compulsary to fill.
+        
+        minlength and maxlength: define a range for the length of the text.
+        Both are optional
+        
+        for numbers min and max
+        
+        step: values should be in multiples of step
+        pattern: match a pattern defined using regular expressions (regex)
+        
+        value -> gives a default value
+        
+        placeholder: filler text hint on inputs/textarea/select
+    -->
+    <form method="post" action="#">
+        <h2>Student Registration Form</h2>
+        <h4><label for="fname">Full Name</label></h4>
+        <input type="text" name="fname" id="fname" required>
+        
+        <h4><label for="pw">Password</label></h4>
+        <input type="password" name="pw" id="pw" minlength="5" maxlength="16" required>
+        <!-- ABCDE1234F -->
+        
+        <h4><label for="pan">PAN Number</label></h4>
+        <input type="text" name="pan" id="pan" pattern="[A-Z]{5}[0-9]{4}[A-Z]{1}" placeholder="Ex: ABCDE1234F">
+        <!-- Regex: regular expressions -->
+        
+        <h4><label for="age">Age in years</label></h4>
+        <input type="number" name="age" id="age" min="0" max="135" value="18">
+
+        <h4><label for="fees">Fees</label></h4>
+        <input type="number" name="fees" id="fees" min="5000" max="500000" step="500">
+
+        <h4><label for="email">Email Address</label></h4>
+        <input type="email" name="email" id="email" required />
+        <h4><label for="rating">ratings</label></h4>
+        <input type="range" name="rating" id="rating" min="1" max="10" required />
+        <h4><label for="profile">upload image</label></h4>
+        <input type="file" name="profile" id="profile" accept="image/*" required />
+        <!-- image/* means any image format or types are accepted -->
+
+        <h4><label for="add">Address</label></h4>
+        <textarea type="Address" name="add" id="add" rows="5" cols="50" required></textarea>
+
+        <h4><label for="dob">Date of Birth</label></h4>
+        <input type="date" name="dob" id="dob" />
+        
+        <h4>Gender</h4>
+        <input type="radio" name="gender" value="m" id="m" />
+        <label for="gender">Male</label>
+        <input type="radio" name="gender" value="f" id="f" />
+        <label for="f">Female</label>
+        <input type="radio" name="gender" value="o" id="o" />
+        <label for="o"  >Other</label>
+
+        <h4><label for="course">select couse</label></h4>
+        <input type="checkbox" name="html" id="bca" />
+        <label for="html">HTML</label>
+
+        <input type="checkbox" name="css"  id="bca" />
+        <label for="css ">CSS </label>
+
+        <input type="checkbox" name="html" id="bca" />
+        <label for="html">JAVA</label>
+
+        <input type="checkbox" name="js" id="js">
+        <label for="js">Javascript</label>
+
+
+        <h4><label for="state">Select State</label></h4>
+        <select name="state" id="state">
+            <option value="MH" selected> Maharashtra</option>
+            <option value="GJ">Gujarat</option>
+            <option value="RJ">Rajasthan</option>
+            <option value="AS">Assam</option>
+            <option value="WB" hidden>West Bengal</option>
+        </select>
+
+        <h4><label for="hobby">Enter a hobby</label></h4>
+        <input type="text" name="hobby" id="hobby" list="hobbylist">
+        <datalist id="hobbylist">
+            <option value="Cricket"></option>
+            <option value="Badminton"></option>
+        </datalist>
+
+        <hr />
+        <input type="submit" value="Register" />
+    </form>
+</body>
+
+</html>

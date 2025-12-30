@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <style>
+        .box {
+            height: 200px;
+            width: 200px;
+            border-radius: 10px;
+            position: relative;
+            transition: 0.5s;
+            box-sizing: border-box;
+            padding: 10px;
+            text-align: justify;
+            font-family: Consolas;
+            font-size: 13px;
+            transition: 1s;
+        }
+
+        /* When I hover on a div, it should be on top of every other div */
+        .red {
+            background-color: salmon;
+            border: 2px solid red;
+        }
+
+        .blue {
+            background-color: lightblue;
+            border: 2px solid blue;
+        }
+
+        .green {
+            background-color: lightgreen;
+            border: 2px solid green;
+        }
+
+        .blue {
+            left: 100px;
+            top: -150px;
+        }
+
+        .green {
+            left: 200px;
+            top: -300px;
+        }
+
+        .box:hover {
+            transform: scale(1.05);
+
+            box-shadow: gray 5px 5px 15px;
+
+            z-index: 10;
+
+        }
+
+
+        /* .red:hover {
+            z-index: 1;
+            box-shadow: gray 5px 5px 15px;
+
+        }
+
+        .blue:hover {
+            z-index: 1;
+            box-shadow: gray 5px 5px 15px;
+        }
+
+        .green:hover {
+            z-index: 1;
+            box-shadow: gray 5px 5px 15px;
+        } */
+
+        /* every element has z-index 0 */
+    </style>
+
+    <div class="box red">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas perspiciatis cum quae sint iusto
+        voluptatum dicta adipisci, expedita quisquam voluptatibus, explicabo ut totam aut molestias, natus in.
+        Voluptates, cumque minus? </div>
+
+    <div class="box blue">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas perspiciatis cum quae sint iusto
+        voluptatum dicta adipisci, expedita quisquam voluptatibus, explicabo ut totam aut molestias, natus in.
+        Voluptates, cumque minus? </div>
+
+    <div class="box green">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas perspiciatis cum quae sint
+        iusto
+        voluptatum dicta adipisci, expedita quisquam voluptatibus, explicabo ut totam aut molestias, natus in.
+        Voluptates, cumque minus? </div>
+</body>
+</head>
+
+</html>

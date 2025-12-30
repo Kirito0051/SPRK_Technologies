@@ -1,0 +1,16 @@
+1st Step
+1) Best to have a design system in mind
+    What colors to use
+    What fonts to use
+    What gaps should be used
+    Theme of the images
+2) Who is the website for, who is the audience?
+    Generally the audiences / stakeholders and client decide the theme / color tone (Color theory)
+3) Generally the above is created by the design team in Figma or Adobe photoshop / Illustrator / Adobe XD
+    Designs are created -> and then shared with developers who convert those designs into websites
+
+2nd Step:
+1) Folder structure
+2) Refer to point 1.1
+
+colors : #0e79b2 #00a896 #f2c94c
